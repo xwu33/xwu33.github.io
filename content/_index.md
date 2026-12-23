@@ -75,6 +75,7 @@ sections:
               *	Answer student questions via email and in person.
               *	Create exams and assignments, and lead lecture for over 200 students.
     
+       items:
         - title: Graduate Research Assistant
           company: CS department at UA
           company_url: ''
@@ -86,8 +87,9 @@ sections:
               *	Conducted deep learning and computer vision analysis on remote sensing data.
               *	Developed a community sampling framework using multiple algorithms.
               *	Extracted public facility locations from satellite data via Google Geocoding API.
-              *	Analyzed satellite data features using Interquartile Range (IQR) techniques and VLMs.                                               
-
+              *	Analyzed satellite data features using Interquartile Range (IQR) techniques and VLMs.
+                                                  
+      items:
         - title: Web Application Developer
           company: Office of Education Technology at UA
           company_url: ''
@@ -99,7 +101,8 @@ sections:
               * Provided security patches and upgrades to existing codebases
               * Supported and maintained PHP web applications for Office of Education Technology
               * Developed the College of Art and Science website with php laravel framework 
-                                                                       
+
+      items:                                                              
         - title: Graduate Assistant
           company: Office of Library Technology at UA
           company_url: 'https://www.ua.edu/'
@@ -113,6 +116,7 @@ sections:
               * Developed an Augmented Reality app using C# for UA Library users
               * Built an AR tour guide for UA virtual library
 
+    items:
         - title: Camp Instructor
           company: the Computer Summer Camp at UA
           company_url: 'https://www.ua.edu/'
@@ -123,6 +127,7 @@ sections:
           description: |2-
               * Guided campers in Java using Greenfoot Scenario
 
+    items:
         - title: Teaching Assistant for CS100
           company: A first course in programming at UA
           company_url: 'https://www.ua.edu/'
