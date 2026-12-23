@@ -63,6 +63,17 @@ sections:
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
                                                          
       items:
+        - title: Instructor of Computer Science 
+          company: Knox College
+          company_url: 'https://www.knox.edu/academics/faculty/wu-xue'
+          company_logo: 
+          location: Galesburg
+          date_start: '2025-09-11'
+          date_end: ''
+          description: |2-    
+              *	Teaching an introductory computer science course to college students.
+              *	Leading a lab section for Java programming language.
+   
         - title: Graduate Teaching Assistant
           company: CS department at UA
           company_url: 'https://cs.ua.edu/'
