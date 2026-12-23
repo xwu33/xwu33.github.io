@@ -78,7 +78,7 @@ sections:
    
         - title: Graduate Research Assistant
           company: CS department at UA
-          company_url: ''
+          company_url: 'https://cs.ua.edu/'
           company_logo: 
           location: Tuscaloosa
           date_start: '2021-08-01'
@@ -91,7 +91,7 @@ sections:
     
         - title: Web Application Developer
           company: Office of Education Technology at UA
-          company_url: ''
+          company_url: 'https://etech.barefield.ua.edu/'
           company_logo: 
           location: Tuscaloosa
           date_start: '2018-11-06'
