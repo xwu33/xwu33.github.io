@@ -65,7 +65,7 @@ sections:
       items:
         - title: Graduate Teaching Assistant
           company: CS department at UA
-          company_url: ''
+          company_url: 'https://cs.ua.edu/'
           company_logo: 
           location: Tuscaloosa
           date_start: '2025-08-01'
