@@ -191,6 +191,17 @@ sections:
           organization_url: https://conferences.computer.org/chase2022/index-2.html
           title: 'IEEE/ACM CHASE Student Travel Award'
           url: ''
+          - certificate_url: https://ml4sci.org/activities/hackathon2020.html
+          date_end: '2020-10-30'
+          date_start: '2020-10-26'
+          description: ''
+          icon: https://ml4sci.org/activities/hackathon2020.html
+          organization: Alabama Cyber Initiative (UA) & Data Science Initiative (Brown University)
+          organization_url: https://conferences.computer.org/chase2022/index-2.html
+          title: '1st Place in Google Earth Engine Challenge, Machine Learning for Science Hackathon (2020)
+          Awarded by Alabama Cyber Initiative (UA) & Data Science Initiative (Brown University)'
+          url: ''
+
     design:
       columns: '2'
   # - block: collection
