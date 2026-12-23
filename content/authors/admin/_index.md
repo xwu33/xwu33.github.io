@@ -120,5 +120,5 @@ social:
 highlight_name: true
 ---
 
-Hi, my name's Shirley and I'm a PhD candidate in computer science department at the University of Alabama. I was a full-time web application developer in Office of Education Technology at the University of Alabama for 3 years. As well as graduate assistant at Office of Library Technology before I graduate. I also have experience making software and web apps. I have worked at a number of projects gaining teamwork and leadership skills.
+Hi, my name is Shirley, and I earned my Ph.D. in Computer Science from the University of Alabama in December 2026. During my Ph.D. program, I have been working as a graduate research assistant for four years, and a graduate teaching assistant for one year. My research mainly focuses on data science, artificial intelligence, and their applications in satellite image analysis.
 {style="text-align: justify;"}
